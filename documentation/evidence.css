@@ -79,6 +79,51 @@ dd {
     line-height: 1.4;
 }
 
+/* PDF export formatting */
+
+@page {
+    size: letter;
+    margin: 0.5in;
+}
+
+@media print {
+    body {
+        font-size: 10pt;
+        line-height: 1.4;
+    }
+
+    section {
+        break-inside: auto;
+        margin-block: 1.25rem;
+    }
+
+    h2 {
+        break-after: avoid;
+    }
+
+    tr,
+    figure {
+        break-inside: avoid;
+    }
+
+    thead {
+        display: table-header-group;
+    }
+
+    .screenshot-grid {
+        break-inside: avoid;
+    }
+
+    .screenshot-grid img {
+        max-height: 6.5in;
+        object-fit: contain;
+    }
+
+    a {
+        overflow-wrap: anywhere;
+    }
+}
+
 @media screen and (max-width: 600px) {
     .screenshot-grid {
         grid-template-columns: 1fr;
