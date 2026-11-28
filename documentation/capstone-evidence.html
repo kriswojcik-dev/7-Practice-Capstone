@@ -207,45 +207,90 @@
                 </li>
             </ul>
         </section>
+
         <section>
             <h2>4. Three Findings and Repairs</h2>
+
             <table>
                 <thead>
                     <tr>
-                        <th>Finding and condition</th>
-                        <th>Impact</th>
-                        <th>Repair</th>
-                        <th>Exact retest and result</th>
+                        <th scope="col">Finding and condition</th>
+                        <th scope="col">Impact</th>
+                        <th scope="col">Repair</th>
+                        <th scope="col">Exact retest and result</th>
                     </tr>
                 </thead>
-                <tbody>
 
+                <tbody>
                     <tr>
                         <td>
-                            The homepage displayed an unstyled navigation list,
-                            an oversized SVG, and stacked article content during
-                            the initial desktop preview.
+                            Missing shared homepage CSS during the
+                            initial desktop preview.
                         </td>
                         <td>
-                            Reduced readability, disrupted visual hierarchy,
-                            and inconsistent navigation across the website.
+                            Unstyled navigation, oversized SVG,
+                            stacked article content, and inconsistent
+                            visual hierarchy.
                         </td>
                         <td>
-                            Restored missing shared component and homepage
-                            styles in styles.css.
+                            Consolidated the missing shared component
+                            and homepage styles into styles.css.
                         </td>
                         <td>
                             Refreshed the homepage using Live Server.
-                            Navigation, SVG sizing, article grid, hero,
-                            and footer displayed as intended.
-                            Desktop visual retest passed.
+                            Navigation, SVG sizing, article cards,
+                            hero, and footer displayed as intended.
+                            Subsequent responsive visual testing at
+                            320px and 200% zoom also passed.
                         </td>
                     </tr>
 
+                    <tr>
+                        <td>
+                            The published website returned a 404
+                            error during initial deployment.
+                            The repository was initially private.
+                        </td>
+                        <td>
+                            Readers could not access the published
+                            website or its content.
+                        </td>
+                        <td>
+                            Changed repository visibility to public
+                            and resolved the publishing issue.
+                        </td>
+                        <td>
+                            Reopened the GitHub Pages URL and
+                            confirmed that the published website
+                            was accessible.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            The original website title, The Price
+                            of Freedom, represented only the
+                            financial article.
+                        </td>
+                        <td>
+                            The website identity did not clearly
+                            represent all three editorial topics.
+                        </td>
+                        <td>
+                            Renamed the website Van Life while
+                            retaining The Price of Freedom as
+                            the financial article title.
+                        </td>
+                        <td>
+                            Reviewed the revised homepage and
+                            confirmed that the branding and article
+                            titles established a clearer hierarchy.
+                        </td>
+                    </tr>
                 </tbody>
             </table>
-            <p>Add two more rows.</p>
         </section>
+
         <section>
             <h2>5. Screenshots</h2>
             <p>[Insert two or three labeled screenshots. Connect each screenshot to a requirement, test, or repair.]</p>
