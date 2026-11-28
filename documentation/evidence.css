@@ -51,6 +51,41 @@ dd {
     margin-block-end: .75rem;
 }
 
+
+/* Screenshot evidence */
+
+.screenshot-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: start;
+}
+
+.screenshot-grid figure {
+    margin: 0;
+    break-inside: avoid;
+}
+
+.screenshot-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #747474;
+}
+
+.screenshot-grid figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+@media screen and (max-width: 600px) {
+    .screenshot-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
 @media print {
     body {
         max-width: none;
