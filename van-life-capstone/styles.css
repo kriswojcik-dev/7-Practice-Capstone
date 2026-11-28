@@ -1,0 +1,384 @@
+:root {
+    /* Module 1: Brand Colors */
+    --color-forest: #203d32;
+    --color-moss: #526b4e;
+    --color-sage: #a8b9a0;
+    --color-cream: #f5f1e7;
+    --color-earth: #80674f;
+
+    /* Module 1: Semantic Colors */
+    --color-background: var(--color-cream);
+    --color-surface: #ffffff;
+    --color-text: #252b27;
+    --color-heading: var(--color-forest);
+    --color-action: var(--color-forest);
+    --color-accent: var(--color-sage);
+    --color-border: var(--color-sage);
+    --color-muted: var(--color-moss);
+    --color-focus: var(--color-moss);
+
+    /* Module 1: Spacing */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-12: 3rem;
+
+    /* Module 1: Typography */
+    --font-display: "Cormorant Garamond", Georgia, serif;
+    --font-body: "Inter", Arial, sans-serif;
+    --text-sm: 0.875rem;
+    --text-lg: 1.25rem;
+    --text-display: clamp(2.5rem, 5vw, 4rem);
+    --text-heading: clamp(1.75rem, 3vw, 2.5rem);
+
+    /* Module 1: Shapes and Surfaces */
+    --radius: 0.5rem;
+    --shadow-sm: 0 2px 6px rgba(32, 61, 50, 0.08);
+
+    /* Article Layout */
+    --measure: 68ch;
+
+    /* L4: Minimal layer scale */
+    --layer-base: 0;
+    --layer-detail: 1;
+}
+
+/* Global foundation */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--color-text);
+    background: var(--color-background);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-display);
+    line-height: 1.2;
+    font-weight: 600;
+    color: var(--color-heading);
+}
+
+h1 {
+    font-size: var(--text-display);
+}
+
+h2 {
+    font-size: var(--text-heading);
+}
+
+.feature-header h1 {
+    color: var(--color-surface);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* L1: Feature header */
+
+.feature-header {
+    position: relative;
+    padding: clamp(2rem, 7vw, 6rem);
+    background: var(--color-action);
+    color: #ffffff;
+}
+
+.eyebrow {
+    color: var(--color-sage);
+    font-weight: 700;
+}
+
+.lede {
+    max-width: var(--measure);
+    font-size: 1.25rem;
+}
+
+/* L3: Anchored header badge */
+
+.issue-badge {
+    position: absolute;
+    inset-block-start: 1rem;
+    inset-inline-end: 1rem;
+    padding: 0.5rem;
+    background: var(--color-accent);
+    color: var(--color-forest);
+}
+
+/* L2: Main editorial layout */
+
+main {
+    max-width: 90rem;
+    margin: auto;
+    padding: var(--space-3);
+}
+
+.story-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+article {
+    min-width: 0;
+}
+
+article section {
+    display: flow-root;
+    margin-block: 3rem;
+    scroll-margin-block-start: 6rem;
+}
+
+
+/* L3: Story navigation */
+
+.story-guide {
+    align-self: start;
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+}
+
+.story-guide a {
+    display: block;
+    padding: 0.4rem;
+}
+
+/* Module 1: Link states */
+
+a {
+    color: var(--color-action);
+    text-decoration: underline;
+    text-underline-offset: var(--space-1);
+}
+
+a:hover {
+    color: var(--color-moss);
+}
+
+a:active {
+    color: var(--color-earth);
+}
+
+/* L5: Section 1 feature image */
+
+.feature-figure {
+    position: relative;
+    margin: 0;
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-sm);
+}
+
+.feature-figure img {
+    border-radius: var(--radius);
+}
+
+/* Arched image enhancement */
+
+@supports (clip-path: shape(from 0% 0%, line to 100% 0%, close)) {
+    .feature-figure img {
+        clip-path: shape(from 0% 100%,
+                line to 0% 45%,
+                curve to 100% 45% with 0% -15% / 100% -15%,
+                line to 100% 100%,
+                close);
+    }
+}
+
+/* Editorial pull quotes */
+
+.pull-quote {
+    margin: 2rem 0;
+    padding: 1rem;
+    border-inline-start: 0.4rem solid var(--color-moss);
+    font-size: 1.35rem;
+    background: var(--color-surface);
+}
+
+/* L5: Section 2 circular campsite photograph */
+
+.campsite-figure {
+    width: min(75%, 20rem);
+    margin: 0 auto 1.5rem;
+}
+
+.shape-portrait,
+.campsite-figure img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.campsite-figure figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    text-align: center;
+    color: var(--color-muted);
+}
+
+.campsite-figure figcaption a {
+    overflow-wrap: anywhere;
+}
+
+/* L2: Monthly expense and budget layout */
+
+.budget-layout {
+    clear: both;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+}
+
+.budget-text,
+.budget-card {
+    min-width: 0;
+}
+
+/* L3: Budget card and controlled overlap */
+
+.budget-card {
+    position: relative;
+    background: var(--color-cream);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+}
+
+.budget-label {
+    position: absolute;
+    z-index: var(--layer-detail);
+    inset-block-start: -0.75rem;
+    inset-inline-start: 1rem;
+    padding: 0.35rem 0.75rem;
+    background: var(--color-forest);
+    color: #fff;
+    font-weight: bold;
+    font-size: 0.875rem;
+    border-radius: 0.25rem;
+
+    /* Decorative label cannot intercept clicks */
+    pointer-events: none;
+}
+
+/* Budget table */
+
+.budget-card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.budget-card th,
+.budget-card td {
+    padding: 0.5rem 0.25rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.budget-card th:last-child,
+.budget-card td:last-child {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.budget-card tfoot {
+    font-weight: bold;
+}
+
+.budget-disclaimer {
+    font-size: 0.875rem;
+    color: var(--color-muted);
+}
+
+/* L6: Documentation */
+
+.documentation {
+    grid-column: 1 / -1;
+    padding: 1rem;
+    background: var(--color-surface);
+}
+
+/* Keyboard accessibility */
+
+:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: var(--space-1);
+}
+
+/* Mobile: Header badge returns to normal flow */
+
+@media (max-width: 600px) {
+    .issue-badge {
+        position: static;
+        display: inline-block;
+        margin-top: 1rem;
+    }
+}
+
+/* Tablet and desktop enhancements */
+
+@media (min-width: 52rem) {
+    .story-layout {
+        grid-template-columns: 14rem minmax(0, 1fr);
+    }
+
+    /* L3: Bounded sticky navigation */
+
+    .story-guide {
+        position: sticky;
+        inset-block-start: 1rem;
+    }
+
+    /* L5: Float the complete campsite figure */
+
+    .campsite-figure {
+        float: inline-start;
+        width: min(45%, 20rem);
+        margin: 0 1.5rem 1rem 0;
+    }
+
+    /* Progressive enhancement for curved text wrap */
+
+    @supports (shape-outside: circle(50%)) {
+        .campsite-figure {
+            shape-outside: circle(50%);
+            shape-margin: 1rem;
+        }
+    }
+}
+
+/* Wider screens: Two-column budget */
+
+@media (min-width: 64rem) {
+    .budget-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: start;
+    }
+}
