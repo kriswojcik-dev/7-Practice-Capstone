@@ -332,6 +332,134 @@ a:active {
     outline-offset: var(--space-1);
 }
 
+/* ========================================
+   MODULE 7: READINESS QUESTIONNAIRE
+   ======================================== */
+
+.readiness-section {
+    background: var(--color-sage);
+    padding: clamp(2rem, 5vw, 4rem);
+}
+
+.readiness-container {
+    max-width: 50rem;
+    margin-inline: auto;
+}
+
+.readiness-form {
+    display: grid;
+    gap: var(--space-6);
+    margin-block-start: var(--space-8);
+    padding: clamp(1rem, 4vw, 2rem);
+    background: var(--color-surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+}
+
+.form-group {
+    display: grid;
+    gap: var(--space-2);
+    min-width: 0;
+}
+
+.form-group label,
+.readiness-form legend {
+    font-weight: 600;
+    color: var(--color-heading);
+}
+
+.readiness-form select,
+.readiness-form input[type="number"] {
+    width: 100%;
+    min-width: 0;
+    padding: var(--space-3);
+    border: 1px solid var(--color-moss);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: inherit;
+}
+
+.readiness-form fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.readiness-form legend {
+    padding-inline: var(--space-2);
+}
+
+.check-option {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-3);
+    padding-block: var(--space-3);
+    cursor: pointer;
+}
+
+.check-option input {
+    flex-shrink: 0;
+    width: 1.25rem;
+    height: 1.25rem;
+    accent-color: var(--color-forest);
+}
+
+.form-help {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-muted);
+}
+
+.form-button,
+.reset-button {
+    padding: var(--space-3) var(--space-6);
+    border: 1px solid var(--color-forest);
+    border-radius: var(--radius);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.form-button {
+    background: var(--color-forest);
+    color: var(--color-surface);
+}
+
+.form-button:hover:not(:disabled) {
+    background: var(--color-moss);
+}
+
+.form-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.reset-button {
+    background: var(--color-surface);
+    color: var(--color-forest);
+}
+
+.reset-button:hover {
+    background: var(--color-cream);
+}
+
+.readiness-result:not(:empty) {
+    margin-block-start: var(--space-6);
+    padding: var(--space-6);
+    background: var(--color-surface);
+    border-inline-start: 4px solid var(--color-forest);
+    border-radius: var(--radius);
+}
+
+.readiness-result h3 {
+    margin-block-start: 0;
+    font-size: var(--text-heading);
+}
+
+
 /* Mobile: Header badge returns to normal flow */
 
 @media (max-width: 600px) {
