@@ -205,6 +205,119 @@
 
         </section>
 
+        <!-- Van Life Readiness Questionnaire -->
+
+        <section class="readiness-section" id="readiness">
+
+            <div class="readiness-container">
+
+                <p class="category-label">
+                    Field Note 02 / Plan Your Journey
+                </p>
+
+                <h2>Are You Ready for Van Life?</h2>
+
+                <p class="section-intro">
+                    Take a moment to evaluate your preparation before
+                    hitting the road. This questionnaire can help you
+                    identify areas that may need additional planning.
+                </p>
+
+                <form id="readiness-form" class="readiness-form">
+
+                    <div class="form-group">
+
+                        <label for="experience">
+                            What stage are you at? (Required)
+                        </label>
+
+                        <select id="experience" name="experience" required>
+                            <option value="">Select your experience</option>
+                            <option value="exploring">Exploring the idea</option>
+                            <option value="preparing">Actively preparing</option>
+                            <option value="current">Currently living in a van</option>
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="monthly-budget">
+                            Estimated monthly budget ($, required)
+                        </label>
+
+                        <p class="form-help" id="budget-help">
+                            Enter an amount between $1 and $100,000.
+                        </p>
+
+                        <input type="number" id="monthly-budget" name="monthly-budget" min="1" max="100000" step="1"
+                            placeholder="2000" aria-describedby="budget-help" required>
+
+                    </div>
+
+                    <fieldset>
+
+                        <legend>
+                            Which preparations have you completed?
+                        </legend>
+
+                        <label class="check-option">
+                            <input type="checkbox" name="preparation" value="savings">
+                            Established an emergency fund
+                        </label>
+
+                        <label class="check-option">
+                            <input type="checkbox" name="preparation" value="parking">
+                            Researched overnight parking
+                        </label>
+
+                        <label class="check-option">
+                            <input type="checkbox" name="preparation" value="sanitation">
+                            Planned water and sanitation needs
+                        </label>
+
+                        <label class="check-option">
+                            <input type="checkbox" name="preparation" value="income">
+                            Established a reliable income source
+                        </label>
+
+                        <label class="check-option">
+                            <input type="checkbox" name="preparation" value="trial">
+                            Completed a trial trip
+                        </label>
+
+                    </fieldset>
+
+                    <button type="submit" class="form-button" disabled>
+                        Check my readiness
+                    </button>
+
+                    <button type="reset" class="reset-button">
+                        Clear responses
+                    </button>
+
+                    <p class="form-help">
+                        Your responses are not stored or collected.
+                        This questionnaire is a planning tool, not
+                        a definitive assessment of readiness.
+                    </p>
+
+                </form>
+
+                <div id="readiness-result" class="readiness-result" role="status" aria-live="polite"></div>
+
+                <noscript>
+                    <p class="form-help">
+                        JavaScript is unavailable. You can still use
+                        the questions above as a personal preparation
+                        checklist. Automated feedback is disabled.
+                    </p>
+                </noscript>
+
+            </div>
+
+        </section>
+
     </main>
 
     <!-- Shared Site Footer -->
