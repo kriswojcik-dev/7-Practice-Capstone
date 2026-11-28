@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>The Price of Freedom</title>
+  <title>The Price of Freedom | Van Life</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,8 +16,21 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="site-brand" href="index.html">Van Life</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="finances.html" aria-current="page">Finances</a></li>
+        <li><a href="living.html">Living</a></li>
+        <li><a href="remote-work.html">Remote Work</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main-content" class="article-main">
   <header class="feature-header">
-    <p class="eyebrow">L1 · Feature Story</p>
+    <p class="eyebrow">01 / Finances</p>
     <h1>The Price of Freedom</h1>
     <p class="lede">
       Trading rent for the open road sounds liberating. But what does that
@@ -25,17 +38,16 @@
     </p>
     <span class="issue-badge">THE REAL COST</span>
   </header>
-  <main>
     <div class="story-layout">
-      <aside class="story-guide">
+      <nav class="story-guide" aria-label="In this story">
         <h2>In this story</h2>
         <a href="#section-one">The Rent You Leave Behind</a>
         <a href="#section-two">The Budget That Moves</a>
-      </aside>
+      </nav>
       <article>
         <h2>The Real Cost of Life on the Road</h2>
         <section id="section-one">
-          <h2>L2-L3 · The Rent You Leave Behind</h2>
+          <h3>The Rent You Leave Behind</h3>
           <figure class="feature-figure">
             <img src="images/van-interior.jpg" alt="The inside of a finished camper van" width="1000" height="700">
             <figcaption>
@@ -118,7 +130,7 @@
           </p>
         </section>
         <section id="section-two">
-          <h2>L4-L5 · The Budget That Moves</h2>
+          <h3>The Budget That Moves</h3>
           <figure class="campsite-figure">
             <img class="shape-portrait" src="images/van-campsite.jpg" alt="A van parked at night beneath a starry sky"
               width="600" height="600">
@@ -190,7 +202,7 @@
             <aside class="budget-card">
               <span class="budget-label">FIELD NOTE 01</span>
 
-              <h3>Sample Monthly Budget</h3>
+              <h4>Sample Monthly Budget</h4>
               <p>Estimated expenses for a full-time van-lifer.</p>
 
               <table>
@@ -268,135 +280,7 @@
       </article>
     </div>
     <section class="documentation">
-      <h2>L6 · Documentation and Testing</h2>
-      <h3>Interaction Testing</h3>
-      <ul>
-        <li>
-          Photographer link: Passed. Opens the original Pexels photograph in a
-          new tab.
-        </li>
-        <li>
-          Keyboard navigation: Passed. Link can be accessed using the Tab key.
-        </li>
-      </ul>
-      <h3>Testing and Validation</h3>
-
-      <p>
-        The layout was tested at 320px, 768px, and 1280px, as well as at 200%
-        browser zoom. The article remained readable without horizontal
-        overflow or unwanted overlap.
-      </p>
-
-      <p>
-        Long-heading and doubled-paragraph tests confirmed that the layout
-        accommodates content growth. Disabling CSS preserved a logical reading
-        order, and keyboard testing confirmed visible focus indicators and
-        working links.
-      </p>
-
-      <p>
-        HTML validation passed with zero errors. CSS validation reported five
-        errors involving clip-path: shape(), shape-outside, and shape-margin.
-        These features were inspected in Chrome, and their visual behavior and
-        progressive fallbacks were tested.
-      </p>
-
-      <p>
-        Stacking-context inspection confirmed that the sticky navigation and
-        clipped photograph create stacking contexts without additional z-index
-        values. Both absolutely positioned labels use explicitly positioned
-        containing blocks.
-      </p>
-
-      <h3>L4 · Layering and Stacking Contexts</h3>
-
-      <p>
-        The page uses a minimal layer scale with two tokens:
-        --layer-base (0) and --layer-detail (1).
-        The FIELD NOTE label uses --layer-detail to establish
-        a predictable overlap with its budget card.
-      </p>
-
-      <p>
-        The sticky navigation creates its own stacking context
-        through position: sticky, while the featured image
-        creates one through clip-path. Neither requires an
-        additional z-index because these elements do not
-        compete with overlapping content.
-      </p>
-
-      <p>
-        The header badge uses absolute positioning within
-        its relatively positioned header. At widths of
-        600px or less, it returns to normal document flow.
-        The FIELD NOTE label uses pointer-events: none
-        so its decorative overlap cannot intercept clicks.
-      </p>
-
-      <p>
-        Layering was inspected in Chrome DevTools.
-        Keyboard focus, navigation links, and photograph
-        credits remained accessible and unobscured.
-      </p>
-
-      <h3>Browser Support and Progressive Enhancement</h3>
-
-      <p>
-        Browser support was reviewed using MDN Web Docs on
-        November 14, 2026.
-      </p>
-
-      <p>
-        The featured photograph uses clip-path with the shape()
-        function to create an arched silhouette. The enhancement
-        is placed inside an @supports rule. Browsers that do not
-        support the feature display the original image with
-        rounded corners instead.
-      </p>
-
-      <p>
-        The campsite photograph uses shape-outside: circle(50%)
-        and shape-margin to create circular text wrapping on
-        wider screens. If shape-outside is unsupported, the
-        photograph remains floated and text wraps around its
-        rectangular margin box. On smaller screens, the image
-        returns to the normal document flow.
-      </p>
-
-      <p>
-        These fallbacks were tested by disabling the enhanced
-        CSS properties in Chrome DevTools. The page remained
-        readable, and no essential content was lost.
-      </p>
-
-      <h4>Browser Support References</h4>
-      <ul>
-        <li>
-          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/basic-shape/shape" target="_blank"
-            rel="noopener noreferrer">
-            MDN: shape() CSS function
-          </a>
-        </li>
-        <li>
-          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/clip-path" target="_blank"
-            rel="noopener noreferrer">
-            MDN: clip-path
-          </a>
-        </li>
-        <li>
-          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/shape-outside" target="_blank"
-            rel="noopener noreferrer">
-            MDN: shape-outside
-          </a>
-        </li>
-        <li>
-          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/shape-margin" target="_blank"
-            rel="noopener noreferrer">
-            MDN: shape-margin
-          </a>
-        </li>
-      </ul>
-
+      <h2>Sources and Credits</h2>
       <h3>Image Credits</h3>
       <p>
         Photographs were sourced from Pexels and credited
@@ -469,22 +353,11 @@
         </li>
       </ul>
 
-      <h3>AI Assistance Disclosure</h3>
-      <p>
-        ChatGPT was used as an assistant for explaining
-        the responsive layout, CSS positioning and
-        stacking contexts, as well as for suggesting testing strategies, identifying and troubleshooting layout issues,
-        and organizing testing
-        documentation.
-      </p>
-      <p>
-        I reviewed and implemented the code in Visual Studio Code,
-        tested the layout at multiple viewport sizes, inspected
-        CSS properties in Chrome DevTools, and verified the
-        interactive elements and progressive fallbacks.
-      </p>
     </section>
   </main>
+  <footer class="site-footer">
+    <p>Van Life | GIT 337 Capstone</p>
+    <p>Exploring the realities of mobile living.</p>
+  </footer>
 </body>
-
 </html>
