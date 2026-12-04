@@ -543,7 +543,6 @@ a:active {
         align-items: start;
     }
 }
-
 /* Module 7: shared site navigation and homepage */
 .skip-link {
     position: absolute;
@@ -555,16 +554,11 @@ a:active {
     color: var(--color-forest);
     z-index: 20;
 }
-
-.skip-link:focus {
-    transform: translateY(0);
-}
-
+.skip-link:focus { transform: translateY(0); }
 .site-header {
     background: var(--color-forest);
     border-bottom: 1px solid var(--color-sage);
 }
-
 .site-nav {
     display: flex;
     flex-wrap: wrap;
@@ -575,18 +569,13 @@ a:active {
     margin-inline: auto;
     padding: var(--space-4) var(--space-6);
 }
-
 .site-brand {
     font-family: var(--font-display);
     font-size: 1.5rem;
     font-weight: 700;
     text-decoration: none;
 }
-
-.site-nav a {
-    color: var(--color-surface);
-}
-
+.site-nav a { color: var(--color-surface); }
 .nav-links {
     display: flex;
     flex-wrap: wrap;
@@ -595,7 +584,6 @@ a:active {
     margin: 0;
     padding: 0;
 }
-
 .nav-links a {
     display: inline-block;
     padding-block: var(--space-2);
@@ -603,18 +591,12 @@ a:active {
     border-bottom: 2px solid transparent;
     transition: color 200ms ease, border-color 200ms ease;
 }
-
 .nav-links a:hover,
 .nav-links a[aria-current="page"] {
     color: var(--color-sage);
     border-bottom-color: var(--color-sage);
 }
-
-.home-main {
-    max-width: none;
-    padding: 0;
-}
-
+.home-main { max-width: none; padding: 0; }
 .home-hero {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -624,14 +606,12 @@ a:active {
     background: var(--color-forest);
     color: var(--color-surface);
 }
-
 .home-hero h1 {
     max-width: 14ch;
     margin-block: var(--space-4);
     color: var(--color-surface);
     font-size: clamp(3rem, 8vw, 6rem);
 }
-
 .hero-image {
     display: block;
     width: 100%;
@@ -642,7 +622,6 @@ a:active {
     border-radius: var(--radius);
     box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.2);
 }
-
 .button-link {
     display: inline-block;
     margin-block-start: var(--space-4);
@@ -654,29 +633,22 @@ a:active {
     text-decoration: none;
     transition: background-color 200ms ease;
 }
-
 .button-link:hover {
     background: var(--color-cream);
     color: var(--color-forest);
 }
-
 .explore-section {
     max-width: 80rem;
     margin-inline: auto;
     padding: clamp(1.5rem, 5vw, 4rem);
 }
-
-.section-intro {
-    max-width: var(--measure);
-}
-
+.section-intro { max-width: var(--measure); }
 .article-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-6);
     margin-block-start: var(--space-8);
 }
-
 .article-card {
     display: flex;
     flex-direction: column;
@@ -687,7 +659,6 @@ a:active {
     box-shadow: var(--shadow-sm);
     transition: transform 200ms ease, box-shadow 200ms ease;
 }
-
 .article-card-image {
     width: 100%;
     aspect-ratio: 16 / 10;
@@ -695,23 +666,19 @@ a:active {
     object-fit: cover;
     border-radius: calc(var(--radius) / 2);
 }
-
 .article-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 6px 16px rgba(32, 61, 50, 0.12);
 }
-
 .article-card h3 {
     font-size: 1.75rem;
     margin-block: var(--space-2);
 }
-
 .article-card a {
     margin-block-start: auto;
     padding-block: var(--space-2);
     font-weight: 600;
 }
-
 .category-label {
     color: var(--color-muted);
     font-size: var(--text-sm);
@@ -719,74 +686,49 @@ a:active {
     text-transform: uppercase;
     letter-spacing: 0.08em;
 }
-
 .site-footer {
     padding: var(--space-8) var(--space-4);
     background: var(--color-forest);
     color: var(--color-surface);
     text-align: center;
 }
-
 .site-footer p {
     margin-block: var(--space-2);
     font-size: var(--text-sm);
 }
-
 .site-nav a:focus-visible,
-.home-hero a:focus-visible {
-    outline-color: var(--color-cream);
-}
-
+.home-hero a:focus-visible { outline-color: var(--color-cream); }
 @media (min-width: 48rem) {
-    .home-hero {
-        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-    }
-
-    .article-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
+    .home-hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+    .article-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 /* Module 7: shared article layout */
-.article-main {
-    max-width: none;
-    padding: 0;
-}
-
+.article-main { max-width: none; padding: 0; }
 .article-main .story-layout {
     max-width: 90rem;
     margin-inline: auto;
     padding: clamp(1rem, 4vw, 3rem);
 }
-
-.article-main article>h2 {
+.article-main article > h2 {
     margin-block: 0 0.5rem;
     font-size: clamp(1.5rem, 2.4vw, 2rem);
     line-height: 1.15;
 }
-
-.article-main article>h2+section {
+.article-main article > h2 + section {
     margin-block-start: 0;
 }
-
-.article-main article>h2+section>h3 {
+.article-main article > h2 + section > h3 {
     margin-block-start: 0;
 }
-
-.article-main article section>h3 {
-    font-size: var(--text-heading);
-}
-
+.article-main article section > h3 { font-size: var(--text-heading); }
 .article-main .documentation {
     max-width: 90rem;
     margin: 2rem auto;
     padding: clamp(1rem, 4vw, 3rem);
     overflow-wrap: anywhere;
 }
-
-.budget-card h4 {
-    font-size: var(--text-heading);
-}
+.budget-card h4 { font-size: var(--text-heading); }
 
 /* Final Capstone: Reused SVG brand illustration */
 
@@ -794,26 +736,6 @@ a:active {
     display: inline-flex;
     align-items: center;
     gap: var(--space-3);
-}
-
-/* Final Capstone: Static preparation guide */
-
-.readiness-guide {
-    margin-block-start: var(--space-6);
-    padding: var(--space-6);
-    background: var(--color-surface);
-    border-inline-start: 4px solid var(--color-forest);
-    border-radius: var(--radius);
-    scroll-margin-block-start: 2rem;
-}
-
-.readiness-guide h3 {
-    margin-block-start: 0;
-    font-size: var(--text-heading);
-}
-
-.readiness-guide li {
-    margin-block: var(--space-2);
 }
 
 .brand-icon {
@@ -826,17 +748,7 @@ a:active {
 
 /* Reduced-motion accessibility */
 @media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    .nav-links a,
-    .button-link,
-    .article-card {
-        transition: none;
-    }
-
-    .article-card:hover {
-        transform: none;
-    }
+    html { scroll-behavior: auto; }
+    .nav-links a, .button-link, .article-card { transition: none; }
+    .article-card:hover { transform: none; }
 }
