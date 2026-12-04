@@ -711,12 +711,15 @@ a:active {
     padding: clamp(1rem, 4vw, 3rem);
 }
 .article-main article > h2 {
-    margin-block: 0 1rem;
+    margin-block: 0 0.5rem;
     font-size: clamp(1.5rem, 2.4vw, 2rem);
     line-height: 1.15;
 }
 .article-main article > h2 + section {
-    margin-block-start: 1rem;
+    margin-block-start: 0;
+}
+.article-main article > h2 + section > h3 {
+    margin-block-start: 0;
 }
 .article-main article section > h3 { font-size: var(--text-heading); }
 .article-main .documentation {
