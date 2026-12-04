@@ -100,9 +100,30 @@ img {
 
 .feature-header {
     position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 22rem;
     padding: clamp(2rem, 7vw, 6rem);
     background: var(--color-action);
     color: #ffffff;
+}
+
+.feature-header::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(20, 38, 31, 0.88), rgba(20, 38, 31, 0.35));
+    content: "";
+}
+
+.feature-cover {
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 60%;
 }
 
 .eyebrow {
@@ -195,6 +216,25 @@ a:active {
 
 .feature-figure img {
     border-radius: var(--radius);
+}
+
+.editorial-figure {
+    max-width: 46rem;
+    margin: 2rem auto;
+}
+
+.editorial-figure img {
+    width: 100%;
+    max-height: 32rem;
+    object-fit: cover;
+    border-radius: var(--radius);
+}
+
+.editorial-figure figcaption {
+    margin-block-start: var(--space-2);
+    color: var(--color-muted);
+    font-size: var(--text-sm);
+    text-align: center;
 }
 
 /* Arched image enhancement */
@@ -577,12 +617,15 @@ a:active {
     color: var(--color-surface);
     font-size: clamp(3rem, 8vw, 6rem);
 }
-.hero-illustration {
+.hero-image {
     display: block;
     width: 100%;
-    max-width: 28rem;
+    max-width: 38rem;
+    aspect-ratio: 4 / 3;
     margin-inline: auto;
-    color: var(--color-sage);
+    object-fit: cover;
+    border-radius: var(--radius);
+    box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.2);
 }
 .button-link {
     display: inline-block;
@@ -620,6 +663,13 @@ a:active {
     border-radius: var(--radius);
     box-shadow: var(--shadow-sm);
     transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.article-card-image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    margin-block-end: var(--space-4);
+    object-fit: cover;
+    border-radius: calc(var(--radius) / 2);
 }
 .article-card:hover {
     transform: translateY(-4px);
