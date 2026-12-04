@@ -205,17 +205,23 @@ a:active {
 /* L5: Section 1 feature image */
 
 .feature-figure {
-    position: relative;
-    margin: 0;
-    padding: 1rem;
+    margin: 0 0 1.5rem;
+    padding: 0.5rem;
     border: 1px solid var(--color-border);
-    border-radius: var(--radius);
+    border-radius: 50% 50% 0 0;
     background: var(--color-surface);
     box-shadow: var(--shadow-sm);
 }
 
 .feature-figure img {
-    border-radius: var(--radius);
+    width: 100%;
+    border-radius: 50% 50% 0 0;
+}
+
+.feature-figure figcaption {
+    margin-block-start: var(--space-2);
+    color: var(--color-muted);
+    font-size: var(--text-sm);
 }
 
 .editorial-figure {
@@ -230,29 +236,18 @@ a:active {
     border-radius: var(--radius);
 }
 
+.editorial-figure--portrait img {
+    width: auto;
+    max-height: 32rem;
+    margin-inline: auto;
+    object-fit: contain;
+}
+
 .editorial-figure figcaption {
     margin-block-start: var(--space-2);
     color: var(--color-muted);
     font-size: var(--text-sm);
     text-align: center;
-}
-
-/* Arched image enhancement */
-
-@supports (clip-path: polygon(0% 100%, 100% 100%, 100% 45%)) {
-    .feature-figure img {
-        clip-path: polygon(0% 100%,
-                0% 45%,
-                10% 38%,
-                25% 34%,
-                40% 32%,
-                50% 31%,
-                60% 32%,
-                75% 34%,
-                90% 38%,
-                100% 45%,
-                100% 100%);
-    }
 }
 
 /* Editorial pull quotes */
@@ -714,6 +709,14 @@ a:active {
     max-width: 90rem;
     margin-inline: auto;
     padding: clamp(1rem, 4vw, 3rem);
+}
+.article-main article > h2 {
+    margin-block: 0 1rem;
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    line-height: 1.15;
+}
+.article-main article > h2 + section {
+    margin-block-start: 1rem;
 }
 .article-main article section > h3 { font-size: var(--text-heading); }
 .article-main .documentation {
