@@ -730,6 +730,22 @@ a:active {
 }
 .budget-card h4 { font-size: var(--text-heading); }
 
+/* Final Capstone: Reused SVG brand illustration */
+
+.site-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.brand-icon {
+    display: block;
+    width: 2.75rem;
+    height: auto;
+    flex-shrink: 0;
+    color: var(--color-sage);
+}
+
 /* Reduced-motion accessibility */
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
