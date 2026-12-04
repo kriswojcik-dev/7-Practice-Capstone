@@ -224,7 +224,8 @@
                     identify areas that may need additional planning.
                 </p>
 
-                <form id="readiness-form" class="readiness-form">
+
+                <form id="readiness-form" class="readiness-form" action="#readiness-guide" method="get">
 
                     <div class="form-group">
 
@@ -232,7 +233,7 @@
                             What stage are you at? (Required)
                         </label>
 
-                        <select id="experience" name="experience" required>
+                        <select id="experience" required>
                             <option value="">Select your experience</option>
                             <option value="exploring">Exploring the idea</option>
                             <option value="preparing">Actively preparing</option>
@@ -248,11 +249,13 @@
                         </label>
 
                         <p class="form-help" id="budget-help">
-                            Enter an amount between $1 and $100,000.
+                            Enter a whole-dollar amount between $1 and $100,000.
+                            If your entry is invalid, correct the amount
+                            before continuing.
                         </p>
 
-                        <input type="number" id="monthly-budget" name="monthly-budget" min="1" max="100000" step="1"
-                            placeholder="2000" aria-describedby="budget-help" required>
+                        <input type="number" id="monthly-budget" min="1" max="100000" step="1" placeholder="2000"
+                            aria-describedby="budget-help" required>
 
                     </div>
 
@@ -263,57 +266,71 @@
                         </legend>
 
                         <label class="check-option">
-                            <input type="checkbox" name="preparation" value="savings">
+                            <input type="checkbox" value="savings">
                             Established an emergency fund
                         </label>
 
                         <label class="check-option">
-                            <input type="checkbox" name="preparation" value="parking">
+                            <input type="checkbox" value="parking">
                             Researched overnight parking
                         </label>
 
                         <label class="check-option">
-                            <input type="checkbox" name="preparation" value="sanitation">
+                            <input type="checkbox" value="sanitation">
                             Planned water and sanitation needs
                         </label>
 
                         <label class="check-option">
-                            <input type="checkbox" name="preparation" value="income">
+                            <input type="checkbox" value="income">
                             Established a reliable income source
                         </label>
 
                         <label class="check-option">
-                            <input type="checkbox" name="preparation" value="trial">
+                            <input type="checkbox" value="trial">
                             Completed a trial trip
                         </label>
 
                     </fieldset>
 
-                    <button type="submit" class="form-button" disabled>
-                        Check my readiness
+                    <p class="form-help">
+                        Review any unchecked preparation areas before continuing.
+                        Your answers are for personal reflection and are not
+                        collected or stored by this website.
+                    </p>
+
+                    <button type="submit" class="form-button">
+                        Review preparation guide
                     </button>
 
                     <button type="reset" class="reset-button">
                         Clear responses
                     </button>
 
-                    <p class="form-help">
-                        Your responses are not stored or collected.
-                        This questionnaire is a planning tool, not
-                        a definitive assessment of readiness.
-                    </p>
-
                 </form>
 
-                <div id="readiness-result" class="readiness-result" role="status" aria-live="polite"></div>
+                <div class="readiness-guide" id="readiness-guide">
 
-                <noscript>
-                    <p class="form-help">
-                        JavaScript is unavailable. You can still use
-                        the questions above as a personal preparation
-                        checklist. Automated feedback is disabled.
+                    <h3>Your Next Steps</h3>
+
+                    <p>
+                        Use the preparation areas above to identify what
+                        you still need to research before living on the road.
                     </p>
-                </noscript>
+
+                    <ul>
+                        <li>
+                            <a href="finances.html">Review financial preparation</a>
+                        </li>
+                        <li>
+                            <a href="living.html">Explore everyday living essentials</a>
+                        </li>
+                        <li>
+                            <a href="remote-work.html">Prepare for remote work</a>
+                        </li>
+                    </ul>
+
+                </div>
+
 
             </div>
 
@@ -330,7 +347,7 @@
         <p>Exploring the realities of mobile living.</p>
 
     </footer>
-    <script src="script.js"></script>
+
 </body>
 
 </html>
