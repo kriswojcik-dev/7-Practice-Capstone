@@ -59,7 +59,10 @@
                 </dd>
 
                 <dt>Code defense</dt>
-                <dd>Recording pending</dd>
+                <dd>
+                    Written code defense included in Section 7
+                    of this evidence document.
+                </dd>
             </dl>
         </section>
 
@@ -419,6 +422,134 @@
                 Final implementation and design decisions were
                 made by me.
             </p>
+        </section>
+
+
+        <section>
+            <h2>7. Written Code Defense</h2>
+
+            <h3>Decision 1: Semantic Structure and Accessibility</h3>
+
+            <p>
+                <strong>Goal:</strong>
+                My goal was to create a website that was easy to
+                navigate for both aspiring and experienced van-lifers,
+                regardless of their device or method of interaction.
+                Since the website contains three distinct editorial
+                topics, maintaining consistent navigation was
+                important for creating a cohesive user experience.
+            </p>
+
+            <p>
+                <strong>Implementation:</strong>
+                I used semantic HTML elements, including header,
+                nav, main, article, section, and footer, to establish
+                a meaningful content structure. Each page includes
+                a skip-to-content link and uses aria-current="page"
+                to identify the active navigation item.
+            </p>
+
+            <p>
+                During the final revisions, I adapted the original
+                camper van SVG into a reusable brand illustration.
+                The SVG uses aria-hidden="true" because the adjacent
+                Van Life text already identifies the website.
+                This prevents unnecessary repetition for users
+                of assistive technology.
+            </p>
+
+            <p>
+                <strong>Evidence and testing:</strong>
+                Keyboard navigation and visible focus indicators
+                were evaluated as part of release testing.
+                Figure 2 demonstrates the current-page indicator
+                and navigation layout at a narrow viewport,
+                while Figure 3 demonstrates a visible focus
+                indicator on the questionnaire.
+            </p>
+
+            <p>
+                <strong>Final choice and result:</strong>
+                I chose to retain a simple, consistent navigation
+                structure rather than introduce unnecessary
+                interactive components. This approach supports
+                accessibility, maintains visual consistency,
+                and allows users to move between editorial
+                topics without unnecessary complexity.
+            </p>
+
+            <h3>Decision 2: Design System and Responsive Layout</h3>
+
+            <p>
+                <strong>Goal:</strong>
+                My goal was to transform previous module work
+                into a unified editorial website rather than
+                a collection of individually designed exercises.
+                The website needed to maintain its visual identity
+                while adapting to different screen sizes.
+            </p>
+
+            <p>
+                <strong>Implementation:</strong>
+                I developed a shared stylesheet using root-level
+                variables, semantic color tokens, spacing tokens,
+                typography, and reusable components. The forest,
+                moss, sage, cream, and earth color palette reinforces
+                the outdoor lifestyle represented by the content.
+                Cormorant Garamond provides an editorial appearance
+                for headings, while Inter supports readability
+                throughout the body content.
+            </p>
+
+            <p>
+                Responsive typography using clamp(), flexible
+                image sizing, CSS Grid, and media queries allows
+                the website to adapt without requiring separate
+                stylesheets for individual pages. Shared components,
+                including navigation, article headers, figures,
+                and pull quotes, maintain consistent styling.
+            </p>
+
+            <p>
+                <strong>Evidence and testing:</strong>
+                Responsive testing included desktop layouts,
+                a 320 CSS pixel viewport, and 200% browser zoom.
+                Figures 1 and 2 demonstrate how the shared design
+                system adapts between desktop and mobile layouts.
+                The navigation wraps at smaller widths, while
+                typography and imagery adjust to the available space.
+            </p>
+
+            <p>
+                <strong>Final choice and result:</strong>
+                I chose to reuse and refine the existing design
+                system instead of rebuilding the website.
+                This reduced unnecessary duplication, improved
+                maintainability, and established a consistent
+                visual experience across all four pages.
+            </p>
+
+            <h3>Reflection</h3>
+
+            <p>
+                Throughout this project, I adapted previous module
+                work and editorial content into a complete website.
+                The transition from the practice checkpoint to the
+                final deliverable involved refining the visual
+                presentation, incorporating editorial photography,
+                restoring the required SVG through shared branding,
+                improving page metadata, and conducting release testing.
+            </p>
+
+            <p>
+                This project reinforced the importance of designing
+                for accessibility, responsiveness, consistency,
+                and maintainability from the beginning. The final
+                website demonstrates how individual technical
+                requirements can work together to support a
+                meaningful and cohesive content experience.
+            </p>
+
         </section>
     </main>
 </body>
