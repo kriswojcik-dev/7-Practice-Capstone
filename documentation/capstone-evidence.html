@@ -67,8 +67,10 @@
         </section>
 
 
+
         <section>
             <h2>2. Concise Requirement Map</h2>
+
             <table>
                 <thead>
                     <tr>
@@ -78,65 +80,151 @@
                         <th scope="col">Reuse decision</th>
                     </tr>
                 </thead>
+
                 <tbody>
                     <tr>
                         <td>Semantic structure</td>
                         <td>All four HTML pages</td>
-                        <td>Organize content into meaningful, accessible sections.</td>
+                        <td>
+                            Organize content into meaningful, accessible
+                            sections using semantic landmarks, logical
+                            heading hierarchies, and descriptive metadata.
+                        </td>
                         <td>Adapt</td>
                     </tr>
+
                     <tr>
                         <td>Design system</td>
                         <td>styles.css</td>
-                        <td>Maintain consistent typography, colors, and spacing.</td>
+                        <td>
+                            Maintain consistent typography, colors, spacing,
+                            interaction states, and reusable components
+                            through shared CSS variables and semantic tokens.
+                        </td>
                         <td>Refactor</td>
                     </tr>
+
                     <tr>
                         <td>Figure and caption</td>
-                        <td>finances.html and article pages</td>
-                        <td>Provide visual context and image attribution.</td>
+                        <td>finances.html, living.html, and remote-work.html</td>
+                        <td>
+                            Provide visual context, support editorial content,
+                            and communicate image descriptions and attribution.
+                        </td>
                         <td>Adapt</td>
                     </tr>
+
                     <tr>
                         <td>Table</td>
                         <td>finances.html</td>
-                        <td>Present estimated monthly van-life expenses.</td>
-                        <td>Adapt</td>
-                    </tr>
-                    <tr>
-                        <td>Form</td>
-                        <td>index.html</td>
-                        <td>Help readers evaluate their readiness for van life.</td>
-                        <td>New</td>
-                    </tr>
-
-                    <tr>
-                        <td>SVG</td>
-                        <td>Shared navigation on all four pages</td>
-                        <td>Provide a scalable camper van brand illustration.</td>
-                        <td>Refactor</td>
-                    </tr>
-
-                    <tr>
-                        <td>Positioning and layering</td>
-                        <td>Article headers, story navigation, and issue badges</td>
-                        <td>Establish visual hierarchy and maintain readable text over photography.</td>
-                        <td>Adapt</td>
-                    </tr>
-
-                    <tr>
-                        <td>Shape</td>
-                        <td>finances.html, living.html, and styles.css</td>
-                        <td>Use arched and circular image treatments to create editorial variety.</td>
+                        <td>
+                            Present estimated monthly van-life expenses
+                            in a structured, accessible format with
+                            descriptive table headings.
+                        </td>
                         <td>Adapt</td>
                     </tr>
 
                     <tr>
                         <td>Form</td>
                         <td>index.html and script.js</td>
-                        <td>Provide a readiness questionnaire with native validation, preparation feedback, and a manual
-                            fallback.</td>
+                        <td>
+                            Provide a readiness questionnaire with accessible
+                            labels, native validation, preparation feedback,
+                            reset functionality, and a manual fallback.
+                        </td>
                         <td>Refactor</td>
+                    </tr>
+
+                    <tr>
+                        <td>SVG</td>
+                        <td>Shared navigation on all four pages</td>
+                        <td>
+                            Repurpose the original camper van illustration
+                            as scalable website branding without replacing
+                            descriptive navigation text.
+                        </td>
+                        <td>Refactor</td>
+                    </tr>
+
+                    <tr>
+                        <td>Navigation</td>
+                        <td>Shared navigation on all four pages</td>
+                        <td>
+                            Provide consistent access to all editorial topics
+                            through descriptive links, skip navigation,
+                            current-page indicators, and keyboard access.
+                        </td>
+                        <td>Refactor</td>
+                    </tr>
+
+                    <tr>
+                        <td>Responsive layout</td>
+                        <td>All four HTML pages and styles.css</td>
+                        <td>
+                            Maintain readability and usability across
+                            viewport sizes through flexible layouts,
+                            CSS Grid, media queries, and responsive typography.
+                        </td>
+                        <td>Refactor</td>
+                    </tr>
+
+                    <tr>
+                        <td>Positioning and layering</td>
+                        <td>
+                            Article headers, story navigation,
+                            issue badges, and styles.css
+                        </td>
+                        <td>
+                            Establish visual hierarchy, maintain navigation
+                            access, and support readable text over
+                            editorial photography.
+                        </td>
+                        <td>Adapt</td>
+                    </tr>
+
+                    <tr>
+                        <td>Shape</td>
+                        <td>finances.html, living.html, and styles.css</td>
+                        <td>
+                            Use arched and circular image treatments
+                            to create editorial variety and reinforce
+                            the publication's visual identity.
+                        </td>
+                        <td>Adapt</td>
+                    </tr>
+
+                    <tr>
+                        <td>Effect and motion</td>
+                        <td>Navigation, article cards, and styles.css</td>
+                        <td>
+                            Provide purposeful interaction feedback
+                            through hover effects and transitions
+                            while respecting reduced-motion preferences.
+                        </td>
+                        <td>Adapt</td>
+                    </tr>
+
+                    <tr>
+                        <td>Testing</td>
+                        <td>All four published pages</td>
+                        <td>
+                            Verify HTML and CSS validity, accessibility,
+                            responsive behavior, form functionality,
+                            published assets, and browser compatibility.
+                        </td>
+                        <td>Refactor</td>
+                    </tr>
+
+                    <tr>
+                        <td>Documentation</td>
+                        <td>capstone-evidence.html and evidence.css</td>
+                        <td>
+                            Record requirements, design decisions, testing
+                            results, repairs, screenshots, asset licenses,
+                            AI assistance, and the written code defense.
+                        </td>
+                        <td>Adapt</td>
                     </tr>
                 </tbody>
             </table>
@@ -452,7 +540,7 @@
             <p>
                 <strong>Evidence and testing:</strong>
                 Keyboard navigation and visible focus indicators were evaluated as part of release testing. Figure 2
-                demonstrates the current-page indicator and navigation layout at a narrow viewport, while  Figure 3
+                demonstrates the current-page indicator and navigation layout at a narrow viewport, while Figure 3
                 demonstrates a visible focus indicator on the questionnaire.
             </p>
 
